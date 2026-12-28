@@ -2,6 +2,7 @@ import CosmicBackground from "@/components/CosmicBackground";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import ConcernStrip from "@/components/ConcernStrip";
+import VedicBannerSection from "@/components/VedicBannerSection";
 import CoreServicesSection from "@/components/CoreServicesSection";
 import HomepageSpotlights from "@/components/HomepageSpotlights";
 import NavgrahaOrbit from "@/components/NavgrahaOrbit";
@@ -24,6 +25,7 @@ export default function HomePage() {
       <main>
         <HeroSection />
         <ConcernStrip />
+        <VedicBannerSection />
         <AdSlotPlaceholder slotName="homepage-banner" enabled={false} />
         <CoreServicesSection />
         <HomepageSpotlights />
