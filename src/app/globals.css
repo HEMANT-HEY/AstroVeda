@@ -312,18 +312,7 @@ body {
   animation: float-slow 5s ease-in-out infinite;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .animate-orbit-slow,
-  .animate-aura-pulse,
-  .animate-float-slow,
-  [data-orbit-arm="true"] {
-    animation: none !important;
-  }
-}
+/* Orbital and decorative animations stay enabled on all devices; users can pause via the Pause Orbits control. */
 
 /* Custom warm scrollbar */
 ::-webkit-scrollbar {
