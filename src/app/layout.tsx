@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Cinzel, Plus_Jakarta_Sans, Noto_Sans_Devanagari } from "next/font/google";
 import { LanguageProvider } from "@/components/LanguageContext";
+import CookieConsentBanner from "@/components/CookieConsentBanner";
+import QuickGuidanceWidget from "@/components/QuickGuidanceWidget";
 import "./globals.css";
 
 const cinzel = Cinzel({
@@ -72,8 +74,12 @@ export default function RootLayout({
       lang="en"
       className={`${cinzel.variable} ${plusJakarta.variable} ${notoDevanagari.variable} dark`}
     >
-      <body className="min-h-screen bg-[#090B24] text-[#F7F3FF] antialiased selection:bg-[#F5C76A]/30 selection:text-[#F7F3FF]">
-        <LanguageProvider>{children}</LanguageProvider>
+      <body className="min-h-screen bg-[#FAF5EE] text-[#1E1338] antialiased selection:bg-[#B68A39]/25 selection:text-[#1E1338]">
+        <LanguageProvider>
+          {children}
+          <CookieConsentBanner />
+          <QuickGuidanceWidget />
+        </LanguageProvider>
       </body>
     </html>
   );

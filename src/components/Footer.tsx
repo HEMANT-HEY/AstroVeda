@@ -27,7 +27,7 @@ export default function Footer() {
   const { lang } = useLanguage();
 
   return (
-    <footer className="relative border-t border-[#F5C76A]/20 bg-[#06081B]/92 backdrop-blur-xl">
+    <footer className="relative border-t border-[#E6D8C3] bg-[#F4ECE0]">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Brand column */}
@@ -86,7 +86,7 @@ export default function Footer() {
             href="https://www.instagram.com/neuralix_apps_solutions/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-[#F5C76A]/30 bg-[#101535]/70 px-4 py-1.5 text-xs font-medium text-[#F7F3FF] transition hover:border-[#F5C76A] hover:text-[#F5C76A]"
+            className="inline-flex items-center gap-2 rounded-full border border-[#D9C7AB] bg-white px-4 py-1.5 text-xs font-medium text-[#241645] shadow-sm transition hover:border-[#B68A39] hover:text-[#9E7326]"
           >
             <svg
               viewBox="0 0 24 24"

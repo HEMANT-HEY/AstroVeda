@@ -1,28 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  --cosmic-midnight: #090b24;
-  --deep-space: #101535;
-  --royal-indigo: #25205b;
-  --nebula-violet: #7139a8;
-  --divine-gold: #f5c76a;
-  --divine-gold-deep: #d49b3c;
-  --celestial-cyan: #48d9e8;
-  --moonlight-white: #f7f3ff;
-  --muted-lavender: #b9b4d5;
-  --background: var(--cosmic-midnight);
-  --foreground: var(--moonlight-white);
+  /* Warm Ivory, Royal Plum & Sacred Gold Luxury Theme */
+  --ivory-canvas: #faf5ee;
+  --ivory-soft: #f4ece0;
+  --surface-white: #ffffff;
+  --royal-plum: #241645;
+  --royal-plum-soft: #352163;
+  --plum-ink: #1e1338;
+  --body-ink: #4a4158;
+  --muted-ink: #726880;
+  --sacred-gold: #b68a39;
+  --sacred-gold-soft: #e6d7be;
+  --lavender-accent: #684c96;
+  --emerald-accent: #186a49;
+
+  /* Mapped compatibility variables so existing components automatically inherit the new theme */
+  --cosmic-midnight: #faf5ee;
+  --deep-space: #f4ece0;
+  --royal-indigo: #241645;
+  --nebula-violet: #684c96;
+  --divine-gold: #b68a39;
+  --divine-gold-deep: #946c23;
+  --celestial-cyan: #5d3f8f;
+  --moonlight-white: #1e1338;
+  --muted-lavender: #5b5268;
+  --background: var(--ivory-canvas);
+  --foreground: var(--plum-ink);
 }
 
 @theme inline {
-  --color-cosmic-midnight: #090b24;
-  --color-deep-space: #101535;
-  --color-royal-indigo: #25205b;
-  --color-nebula-violet: #7139a8;
-  --color-divine-gold: #f5c76a;
-  --color-celestial-cyan: #48d9e8;
-  --color-moonlight-white: #f7f3ff;
-  --color-muted-lavender: #b9b4d5;
+  --color-cosmic-midnight: #faf5ee;
+  --color-deep-space: #f4ece0;
+  --color-royal-indigo: #241645;
+  --color-nebula-violet: #684c96;
+  --color-divine-gold: #b68a39;
+  --color-celestial-cyan: #5d3f8f;
+  --color-moonlight-white: #1e1338;
+  --color-muted-lavender: #5b5268;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
@@ -32,17 +47,96 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--cosmic-midnight);
-  color: var(--moonlight-white);
+  background-color: var(--ivory-canvas);
+  color: var(--plum-ink);
 }
 
 body {
-  background-color: var(--cosmic-midnight);
-  color: var(--moonlight-white);
+  background-color: var(--ivory-canvas);
+  color: var(--plum-ink);
   font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Automatic readable adaptation for existing utility classes written for the earlier dark theme */
+.bg-\[\#090B24\],
+.bg-\[\#090B24\]\/90,
+.bg-\[\#090B24\]\/82,
+.bg-\[\#090B24\]\/80,
+.bg-\[\#090B24\]\/75,
+.bg-\[\#090B24\]\/70,
+.bg-\[\#090B24\]\/65,
+.bg-\[\#090B24\]\/60,
+.bg-\[\#090B24\]\/55,
+.bg-\[\#090B24\]\/50,
+.bg-\[\#090B24\]\/45,
+.bg-\[\#06081B\]\/92,
+.bg-\[\#101535\],
+.bg-\[\#101535\]\/75,
+.bg-\[\#101535\]\/70,
+.bg-\[\#101535\]\/60,
+.bg-\[\#0D1132\]\/98 {
+  background-color: #f6efe4 !important;
+}
+
+.text-\[\#F7F3FF\],
+.text-\[\#F7F3FF\]\/90,
+.text-\[\#F7F3FF\]\/88,
+.text-\[\#F7F3FF\]\/80 {
+  color: #1e1338 !important;
+}
+
+.text-\[\#B9B4D5\],
+.text-\[\#B9B4D5\]\/90,
+.text-\[\#B9B4D5\]\/88,
+.text-\[\#B9B4D5\]\/85,
+.text-\[\#B9B4D5\]\/80,
+.text-\[\#B9B4D5\]\/75,
+.text-\[\#B9B4D5\]\/70,
+.text-\[\#B9B4D5\]\/65 {
+  color: #5a5068 !important;
+}
+
+.text-\[\#F5C76A\],
+.text-\[\#F5C76A\]\/90,
+.text-\[\#F5C76A\]\/85,
+.text-\[\#F5C76A\]\/80 {
+  color: #9e7326 !important;
+}
+
+.text-\[\#48D9E8\],
+.text-\[\#48D9E8\]\/90,
+.text-\[\#48D9E8\]\/85,
+.text-\[\#48D9E8\]\/80 {
+  color: #4f3585 !important;
+}
+
+.text-\[\#3DD9A5\] {
+  color: #186a49 !important;
+}
+
+.text-\[\#FF9C90\] {
+  color: #a6342a !important;
+}
+
+.border-\[\#B9B4D5\]\/10,
+.border-\[\#B9B4D5\]\/12,
+.border-\[\#B9B4D5\]\/15,
+.border-\[\#B9B4D5\]\/18,
+.border-\[\#B9B4D5\]\/20,
+.border-\[\#B9B4D5\]\/25 {
+  border-color: rgba(182, 138, 57, 0.24) !important;
+}
+
+.border-\[\#F5C76A\]\/20,
+.border-\[\#F5C76A\]\/25,
+.border-\[\#F5C76A\]\/28,
+.border-\[\#F5C76A\]\/30,
+.border-\[\#F5C76A\]\/35,
+.border-\[\#F5C76A\]\/45 {
+  border-color: rgba(182, 138, 57, 0.36) !important;
 }
 
 /* Typography helpers */
@@ -54,75 +148,62 @@ body {
   font-family: var(--font-noto-devanagari), var(--font-plus-jakarta), sans-serif;
 }
 
-/* Premium cosmic glassmorphism */
+/* Luxury Warm Ivory Cards */
 .glass-cosmic {
-  background: linear-gradient(
-    145deg,
-    rgba(22, 27, 68, 0.72) 0%,
-    rgba(13, 16, 46, 0.84) 100%
-  );
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(245, 199, 106, 0.22);
+  background: linear-gradient(180deg, #ffffff 0%, #fcf8f2 100%);
+  border: 1px solid #e6d8c3;
   box-shadow:
-    0 20px 50px rgba(4, 5, 18, 0.55),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    0 14px 40px rgba(36, 22, 69, 0.06),
+    0 2px 6px rgba(36, 22, 69, 0.03);
 }
 
 .glass-cosmic-soft {
-  background: rgba(16, 21, 53, 0.58);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(185, 180, 213, 0.16);
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid #e9dcc9;
+  box-shadow: 0 8px 24px rgba(36, 22, 69, 0.04);
 }
 
 .glass-cosmic:hover {
-  border-color: rgba(245, 199, 106, 0.44);
+  border-color: #c9a154;
 }
 
-/* Divine gold action button */
+/* Primary Royal Plum Action Button */
 .btn-divine-gold {
-  background: linear-gradient(135deg, #f9d98b 0%, #f5c76a 42%, #cf912e 100%);
-  color: #090b24;
-  font-weight: 700;
+  background: linear-gradient(135deg, #2d1b57 0%, #241645 60%, #1c1037 100%);
+  color: #ffffff !important;
+  font-weight: 600;
   letter-spacing: 0.04em;
-  box-shadow:
-    0 8px 28px rgba(245, 199, 106, 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.55);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+  box-shadow: 0 8px 22px rgba(36, 22, 69, 0.22);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
 }
 
 .btn-divine-gold:hover {
   transform: translateY(-2px);
-  filter: brightness(1.06);
-  box-shadow:
-    0 12px 36px rgba(245, 199, 106, 0.45),
-    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  background: linear-gradient(135deg, #3a2370 0%, #2b1a52 100%);
+  box-shadow: 0 12px 28px rgba(36, 22, 69, 0.3);
 }
 
 .btn-divine-gold:active {
   transform: translateY(0);
 }
 
-/* Celestial secondary button */
+/* Secondary Ivory / Gold Outline Button */
 .btn-celestial {
-  background: rgba(37, 32, 91, 0.48);
-  color: var(--moonlight-white);
-  border: 1px solid rgba(72, 217, 232, 0.42);
-  backdrop-filter: blur(12px);
-  transition: all 0.25s ease;
+  background: #ffffff;
+  color: #241645 !important;
+  border: 1px solid #d7c3a2;
+  transition: all 0.22s ease;
 }
 
 .btn-celestial:hover {
-  background: rgba(72, 217, 232, 0.14);
-  border-color: rgba(72, 217, 232, 0.85);
-  box-shadow: 0 0 24px rgba(72, 217, 232, 0.25);
-  transform: translateY(-2px);
+  background: #f6efe4;
+  border-color: #b68a39;
+  transform: translateY(-1px);
 }
 
-/* Gold text gradient */
+/* Editorial Plum-Gold Gradient Text */
 .text-gold-gradient {
-  background: linear-gradient(120deg, #fff1c9 0%, #f5c76a 48%, #d79c3a 100%);
+  background: linear-gradient(120deg, #5d3f8f 0%, #8f6820 55%, #b68a39 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -131,24 +212,28 @@ body {
 /* Form inputs */
 .cosmic-input {
   width: 100%;
-  background: rgba(9, 11, 36, 0.72);
-  border: 1px solid rgba(185, 180, 213, 0.22);
-  color: var(--moonlight-white);
+  background: #ffffff;
+  border: 1px solid #dfd1bc;
+  color: #1e1338;
   border-radius: 0.75rem;
   padding: 0.625rem 0.85rem;
   font-size: 0.875rem;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cosmic-input option {
+  background: #ffffff;
+  color: #1e1338;
 }
 
 .cosmic-input::placeholder {
-  color: rgba(185, 180, 213, 0.5);
+  color: #968ca3;
 }
 
 .cosmic-input:focus {
   outline: none;
-  border-color: rgba(245, 199, 106, 0.72);
-  background: rgba(12, 16, 48, 0.88);
-  box-shadow: 0 0 0 3px rgba(245, 199, 106, 0.16);
+  border-color: #5d3f8f;
+  box-shadow: 0 0 0 3px rgba(93, 63, 143, 0.14);
 }
 
 /* Animated nav underline */
@@ -161,12 +246,12 @@ body {
   position: absolute;
   left: 0;
   bottom: -4px;
-  height: 1.5px;
+  height: 2px;
   width: 100%;
-  background: linear-gradient(90deg, #f5c76a, #48d9e8);
+  background: linear-gradient(90deg, #b68a39, #5d3f8f);
   transform: scaleX(0);
   transform-origin: center;
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.25s ease;
 }
 
 .nav-link-underline:hover::after,
@@ -196,12 +281,12 @@ body {
 @keyframes aura-pulse {
   0%,
   100% {
-    opacity: 0.55;
+    opacity: 0.45;
     transform: scale(1);
   }
   50% {
-    opacity: 0.9;
-    transform: scale(1.06);
+    opacity: 0.75;
+    transform: scale(1.04);
   }
 }
 
@@ -211,7 +296,7 @@ body {
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
   }
 }
 
@@ -227,7 +312,6 @@ body {
   animation: float-slow 5s ease-in-out infinite;
 }
 
-/* Reduced motion accessibility */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -241,22 +325,18 @@ body {
   }
 }
 
-/* Custom sleek scrollbar */
+/* Custom warm scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #090b24;
+  background: #f4ece0;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #3c347a, #7139a8);
+  background: linear-gradient(180deg, #c9a154, #5d3f8f);
   border-radius: 999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #f5c76a, #7139a8);
 }
 
 /* Crisp Print / PDF Report Styling */
@@ -293,7 +373,6 @@ body {
     color: #111111 !important;
     border-color: #cbd5e1 !important;
     box-shadow: none !important;
-    backdrop-filter: none !important;
   }
 
   svg text {
